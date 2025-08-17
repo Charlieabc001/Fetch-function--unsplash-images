@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Generator Page</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo"><img src="./custom logo 3.jpg" alt="" width="40px"></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Search & Generate Images</h1>
+        <div>
+            <input type="text" id="searchInput" placeholder="Enter search term">
+            <button onclick="fetchImage()">Generate Image</button>
+
+    <div id="image-container"></div>
+
+    </section>
+
+    <!-- Image Section -->
+    <section class="image-section">
+       
+        <p>Generated images will appear here:</p>
+        <div class="image-container" id="imageContainer">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <script src="index.js">
+        
+    </script>
+
+</body>
+</html>
